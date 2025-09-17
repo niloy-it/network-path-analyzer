@@ -31,7 +31,7 @@ This tool is designed for anyone who needs to understand and validate network co
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/your-username/network-path-analyzer.git
+    git clone https://git@github.com:niloy-it/network-path-analyzer.git
     cd network-path-analyzer
     ```
 
